@@ -310,6 +310,3 @@ pytest
 - Add alerting for failed pipelines.
 - Add automated root cause classification.
 
-## Project Positioning
-
-This project demonstrates practical Data Engineering skills beyond basic ETL. It focuses on diagnosing pipeline bottlenecks, redesigning the pipeline, implementing measurable improvements, and making the final system trusted and operationally visible.
